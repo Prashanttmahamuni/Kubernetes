@@ -15,7 +15,7 @@ Before setting up a cluster, each node must have a **container runtime** (like D
 ***
 
 ### 🚀 **Cluster Setup Process**
-        
+                
 The cluster is initialized on the **master node** using the `kubeadm init` command. This process sets up the control plane and assigns a virtual private subnet (VPS) for the cluster's networking. **Worker nodes** then join the cluster by executing a specific `kubeadm join` command provided by the master, which includes a unique token for authentication.
 
 To enable **Pod-to-Pod communication** within the cluster, a **CNI plugin** (like Calico or Flannel) must be installed after initialization.
